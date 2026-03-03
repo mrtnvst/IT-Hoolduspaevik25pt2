@@ -1,6 +1,6 @@
-Siin on põhjalik README.md fail, mis selgitab sinu antud koodi põhjal rakenduse funktsionaalsust, installimist ja kasutamist.
-
 IT Hoolduspäevik (CLI)
+
+Üksi tehtud töö Marteni poolt.
 
 See on Pythonis loodud käsurearakendus (CLI), mis on mõeldud IT-alaste hooldustööde ja logikirjete haldamiseks. Programm võimaldab hoida järge tehtud töödel, nende staatusel ja kirjeldustel, salvestades kõik andmed automaatselt JSON-faili.
 
